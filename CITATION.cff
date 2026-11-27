@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "peyvanta-metaopt: Scikit-learn Compatible Metaheuristic Feature Selection for Medical AI"
+message: "If you use peyvanta-metaopt in your research, please cite it as below."
+type: software
+authors:
+  - family-names: "Abdollahi"
+    given-names: "Jafar"
+    orcid: "https://orcid.org/0000-0002-4820-9618"
+    affiliation: "Peyvanta AI Lab"
+repository-code: "https://github.com/Jafar-Abdollahi/peyvanta-metaopt"
+url: "https://jafarabdollahi.ir"
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-27"
+keywords:
+  - feature-selection
+  - metaheuristics
+  - genetic-algorithm
+  - particle-swarm-optimization
+  - whale-optimization
+  - medical-ai
+  - scikit-learn
